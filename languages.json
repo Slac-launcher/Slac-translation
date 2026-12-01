@@ -11,6 +11,11 @@
     {
       "code": "uk",
       "name": "Українська"
+    },
+    {
+      "code": "pl",
+      "name": "Polski"
     }
+    
   ]
 }
